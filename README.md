@@ -8,7 +8,7 @@ At [ZORA Web Design](https://www.zorawebdesign.com), I work on client websites a
 
 ## Selected work
 
-- **[Care CMS](https://www.zorawebdesign.com/en/care-cms/)** — a database-free CMS with a PHP editing dashboard, file-based content and a published website frontend.
+- **[Care CMS](https://www.zorawebdesign.com/en-2/cms-for-doctors/)** — a database-free CMS with a PHP editing dashboard, file-based content and a published website frontend.
 - **[Fontified](https://github.com/timgumj/Fontified)** — a typography toolkit for WordPress and Divi, with font previews, self-hosted font uploads and CSS controls.
 - **[Womb & Heart](https://wombandheart.ch/)** — a client website bringing editorial content, course discovery and external signup and checkout services together.
 - **[ZORA Web Design](https://www.zorawebdesign.com/)** — my bilingual portfolio and the home of my services and project case studies.
