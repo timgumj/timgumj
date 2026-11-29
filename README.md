@@ -1,16 +1,24 @@
-## Hi there 👋
+# Julius Timgum
 
-<!--
-**timgumj/timgumj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web designer & developer · Vienna, Austria**
 
-Here are some ideas to get you started:
+I build websites with considered design, clear content and practical tools for the people who maintain them. My work combines SvelteKit, WordPress and PHP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+At [ZORA Web Design](https://www.zorawebdesign.com), I work on client websites and develop tools that make editing and managing them simpler.
+
+## Selected work
+
+- **[Care CMS](https://www.zorawebdesign.com/en/care-cms/)** — a database-free CMS with a PHP editing dashboard, file-based content and a published website frontend.
+- **[Fontified](https://github.com/timgumj/Fontified)** — a typography toolkit for WordPress and Divi, with font previews, self-hosted font uploads and CSS controls.
+- **[Womb & Heart](https://wombandheart.ch/)** — a client website bringing editorial content, course discovery and external signup and checkout services together.
+- **[ZORA Web Design](https://www.zorawebdesign.com/)** — my bilingual portfolio and the home of my services and project case studies.
+
+Client source repositories stay private. Public case studies and live websites show the resulting work.
+
+## How I work
+
+Responsive interfaces, reusable components, accessible markup, search-friendly page structure and straightforward editing workflows. I care about the details that make a website useful after launch.
+
+**Tools:** SvelteKit · JavaScript · TypeScript · PHP · HTML · CSS · WordPress · Divi · Git · GitHub Actions
+
+[Explore my work →](https://www.zorawebdesign.com/)
